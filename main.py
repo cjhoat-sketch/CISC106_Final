@@ -1935,7 +1935,7 @@ set_site_information(
     description="An secret event planner that caters to a diverse amount of things and has a panic button to hide the screen from anyone that you want",
     sources="BlockPy Workbook, Claude, Gemini",
     planning=[],
-    links=["https://github.com/cjhoat-sketch/CISC106_Final"]
+    links=["https://github.com/cjhoat-sketch/CISC106_Final", "https://youtu.be/1Z2G3FXNX1k"]
 )
 hide_debug_information()
 # START THE WEBSITE
