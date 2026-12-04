@@ -399,6 +399,8 @@ def home(state: State) -> Page:
             rose_button("Save Phrase", "home_action",
                    [Argument("action", "save")]),
         "\n",
+        change_text_size(("When you are in the discreet page, enter your phrase into the edit section at the bottom to return!"), "12px"),
+        "\n",
             rose_button("Discreet Exit", "home_action",
                    [Argument("action", "panic")])
         )
@@ -1953,3 +1955,4 @@ start_server(State(
     error_message="",
     saved_events=[]
 ))
+
